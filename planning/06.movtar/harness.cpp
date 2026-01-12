@@ -35,6 +35,7 @@
 #include <string>
 #include <utility>
 #include <vector>
+#include <unordered_map>
 #include "args.h"
 #include "env.h"
 #include "zsim_hooks.h"
