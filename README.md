@@ -1,4 +1,4 @@
-# RTRBench
+# RTRBench 
 
 Real-Time Robotics Benchmark (RTRBench) is a collection of 16 robotic kernels.
 The kernels span the entire software pipeline of most autonomous robots.
